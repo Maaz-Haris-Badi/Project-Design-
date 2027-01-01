@@ -1,0 +1,21 @@
+# LaTeX auxiliary / build files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.synctex.gz
+*.toc
+*.xdv
+*.nav
+*.snm
+*.vrb
+*.bcf
+*.run.xml
+
+# Uncomment the line below if you do NOT want to push your compiled PDF
+# *.pdf

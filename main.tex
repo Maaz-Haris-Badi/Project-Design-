@@ -1,0 +1,138 @@
+\documentclass[12pt, a4paper]{article}
+\usepackage{graphicx} % Required for inserting images
+
+%Packages
+\usepackage{XCharter}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{titlesec}
+\usepackage{booktabs} % For professional-looking tables
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{shapes,arrows.meta,positioning,calc}
+\usepackage{pgfplots}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage{float}
+\usepackage{tabularx}
+\usepackage{xltabular}
+\usepackage{array} % Added to enforce strict table/figure placement
+\usepackage[hidelinks]{hyperref}
+
+
+% --- Header/Footer Setup ---
+\pagestyle{fancy}
+\fancyhf{}
+\chead{Project Design Handbook}
+\lhead{\includegraphics[width=1cm]{HU Logo.png}} 
+\cfoot{\thepage}
+\setlength{\headheight}{32.80098pt}
+\addtolength{\topmargin}{-20.80098pt}
+\pgfplotsset{compat=1.18}
+
+\begin{document}
+
+% --- Title Page ---
+\begin{titlepage}
+    \centering
+    \includegraphics[width=0.6\textwidth]{HU Logo.png} \\
+    \vspace{4cm}
+    \Huge \textbf{PROJECT DESIGN HANDBOOK} \\
+
+\end{titlepage}
+
+\newpage
+\null
+\thispagestyle{empty}
+\newpage
+\tableofcontents{}
+\newpage
+\null
+\thispagestyle{empty}
+\newpage
+\section{Aims}
+This course guides students through a structured stage-gate systems engineering process to develop a capstone project proposal for
+Final Year Project execution. Through structured requirements analysis, functional modeling, concept development, trade studies, and
+initial architecture definition, students learn how disciplined documentation and iterative decision-making shape real engineering
+projects. Weekly deliverables, mock reviews, and formal gate presentations build professional skills in requirements engineering,
+technical communication, risk assessment, and collaborative project planning. By the end of the semester, students will have
+produced a validated project concept, well-defined requirements, coherent system-level design, justified conceptual choices,
+preliminary architecture, and a practical project plan, providing a strong foundation for capstone success. Systems engineering
+provides a common language for teams working across disciplines, helping them connect different perspectives into a shared
+understanding of a problem and its solution. Students will learn to communicate across technical boundaries and bring
+complementary expertise together in their capstone proposals.
+
+\section{Learning Outcomes}
+By the end of this course, students will be able to:
+
+\vspace{0.8em} % Small breathing room between the sentence and the table
+
+\noindent
+{\small
+ \renewcommand{\arraystretch}{1.25}
+ \setlength{\tabcolsep}{6pt}
+ \setlength{\arrayrulewidth}{0.4pt}
+\begin{xltabular}{\textwidth}{| p{1.2cm} | >{\raggedright\arraybackslash}X | p{2.4cm} |}
+  \hline
+  \textbf{CLO} & \textbf{Description} & \textbf{Learning \newline Domain Level} \\
+  \hline
+  \endfirsthead
+  \hline
+  \textbf{CLO} & \textbf{Description} & \textbf{Learning \newline Domain Level} \\
+  \hline
+  \endhead
+  \textbf{CLO 1} & Analyse stakeholder needs from interviews and source documents to derive clear, testable requirements, and specify a verification method for each requirement. & \centering\arraybackslash COG - 4 \\
+  \hline
+  \textbf{CLO 2} & Analyse the system's operating context to define its boundary and external interfaces, and decompose its functions into a functional model that covers all identified use cases and scenarios. & \centering\arraybackslash COG - 4 \\
+  \hline
+  \textbf{CLO 3} & Evaluate alternative system-level design concepts through trade studies against the stakeholder requirements, and justify the selection of the most suitable concept. & \centering\arraybackslash COG - 5 \\
+  \hline
+  \textbf{CLO 4} & Develop a system architecture by identifying subsystems and their interfaces, allocating functions to each subsystem, and deriving subsystem specifications through trade studies that balance cost, schedule and performance. & \centering\arraybackslash COG - 6 \\
+  \hline
+  \textbf{CLO 5} & Apply appropriate engineering tools to support preliminary design decisions in developing the capstone proposal. & \centering\arraybackslash COG - 3 \\
+  \hline
+  \textbf{CLO 6} & Demonstrate commitment to structured systems engineering practice by planning stage-gate work, managing risks, refining scope and design through formal reviews, and communicating technical work to stakeholders through reports and presentations. & \centering\arraybackslash AFF - 3 \\
+  \hline
+\end{xltabular}}
+
+\section{Capstone Journey}
+The capstone is the culmination of your undergraduate engineering education, bringing together the knowledge and skills you have developed to address a real engineering problem. Previously, it was a two-semester sequence consisting of Capstone I and Capstone II. It now spans three semesters with the addition of Project Design, giving teams dedicated time to understand the problem and plan their solution before they begin building it.\\
+You will work with your team on the same project throughout the sequence, with each course building directly on the one before it. \\ 
+\\
+\textbf{Project Design (ENGR 303), Semester 6} \\
+Capstone 0 establishes what your team will build and why. You will form your team, select a project, identify stakeholder needs and define clear, testable requirements. You will then evaluate alternative design concepts and develop the initial system architecture. By the end of the semester, your team will have an approved capstone proposal, a project plan and an initial bill of materials.\\
+\\
+\textbf{Capstone I (EE/CE 491), Semester 7} \\
+Capstone I focuses on proving that your idea works. Building on the proposal developed in Capstone 0, your team will build and test a proof of concept to demonstrate the feasibility of your design. You will finish the semester with an evaluated proof of concept and a Project Proposal Document.\\
+\\
+\textbf{Capstone II (EE/CE 492), Semester 8} \\
+Capstone II focuses on delivering the complete solution. Your team will develop the proof of concept into a working prototype, then test and present it. The course concludes with your prototype, thesis, poster and participation in the Project Expo.
+
+\section{Projects and Teams}
+Your project and your team will stay with you for three semesters, so these early choices shape your entire capstone experience. This section explains what makes a suitable project, how the two pathways differ, how to form a team, what is required at Gate 1 and how changes are handled.
+\subsection{Project Eligibility Criteria}
+A capstone project should address a clear need and offer enough depth to engage every team member for three semesters. It must meet four requirements:
+\begin{enumerate}
+    \item \textbf{Engineering design}: It includes a significant electrical or computer engineering design component.
+    \item \textbf{Intellectual contribution}: It allows your team to contribute something of its own, such as a new solution or a meaningful improvement to an existing one.
+    \item \textbf{Appropriate scope}: It justifies three semesters of work by the whole team.
+    \item \textbf{Sustainable development}: It is clearly linked to at least one United Nations Sustainable Development Goal (SDG).
+\end{enumerate}
+
+\subsection{Project Pathways}
+You will choose between the Takhleeq and in-house pathways. Both follow the same stages, submit the same deliverables and use the same grade weights. They differ mainly in where the project comes from, who supports you and who evaluates you.\\
+\\
+\textbf{Takhleeq (Industry-sponsored)}\\
+You select a project from the Takhleeq Office's list of vetted company projects. The Takhleeq Office matches teams to companies and has the final say on project allocation. A Takhleeq Assistant Manager and a company liaison support your team, with the liaison also serving as co-advisor. Industry stakeholders evaluate your gate presentations.\\
+This pathway is a commitment to the company's project for approximately 1.5 years. Treat sponsor information as confidential unless the sponsor says otherwise in writing, and send any confidentiality or intellectual property agreement to the Takhleeq Office before signing.\\
+\\
+\textbf{In-house} \\
+Your project is proposed by a faculty member, or you bring your own idea and a faculty member takes it up. Assistant Managers and a Research Assistant support your team, and two assigned faculty members evaluate your gate presentations. A co-advisor is added only if the project needs one, for example when it spans several disciplines.
+
+\subsection{Team Formation}
+Each team has four or five members, and more than half must be from Electrical and Computer Engineering (ECE). Students from other programs may join within the five-member limit. A different size is permitted only in exceptional cases, with written approval from the Capstone Committee before Gate 1.\\
+Build your team around complementary skills in hardware, software, analysis, technical writing and organisation. Discuss availability, interests and expectations before committing, and agree on how you will communicate, divide work and resolve disagreements.\\
+If you have not found a team, email the Capstone Committee by [deadline to be confirmed]. Do not wait for Gate 1.
+\end{document}
