@@ -11,6 +11,7 @@
 \usepackage{booktabs} % For professional-looking tables
 \usepackage{fancyhdr}
 \usepackage{tikz}
+\usepackage{multirow}
 \usetikzlibrary{shapes,arrows.meta,positioning,calc}
 \usepackage{pgfplots}
 \usepackage{setspace}
@@ -70,31 +71,30 @@ By the end of this course, students will be able to:
 \vspace{0.8em} % Small breathing room between the sentence and the table
 
 \noindent
-{\small
+{\footnotesize
  \renewcommand{\arraystretch}{1.25}
  \setlength{\tabcolsep}{6pt}
- \setlength{\arrayrulewidth}{0.4pt}
-\begin{xltabular}{\textwidth}{| p{1.2cm} | >{\raggedright\arraybackslash}X | p{2.4cm} |}
-  \hline
+\begin{xltabular}{\textwidth}{@{} p{1.2cm} >{\raggedright\arraybackslash}X p{2.4cm} @{}}
+  \toprule
   \textbf{CLO} & \textbf{Description} & \textbf{Learning \newline Domain Level} \\
-  \hline
+  \midrule
   \endfirsthead
-  \hline
+  \toprule
   \textbf{CLO} & \textbf{Description} & \textbf{Learning \newline Domain Level} \\
-  \hline
+  \midrule
   \endhead
-  \textbf{CLO 1} & Analyse stakeholder needs from interviews and source documents to derive clear, testable requirements, and specify a verification method for each requirement. & \centering\arraybackslash COG - 4 \\
+  \textbf{CLO 1} & Analyse stakeholder needs from interviews and source documents to derive clear, testable requirements, and specify a verification method for each requirement. & \centering\arraybackslash COG - 4 \\[1.1cm]
   \hline
-  \textbf{CLO 2} & Analyse the system's operating context to define its boundary and external interfaces, and decompose its functions into a functional model that covers all identified use cases and scenarios. & \centering\arraybackslash COG - 4 \\
+  \textbf{CLO 2} & Analyse the system's operating context to define its boundary and external interfaces, and decompose its functions into a functional model that covers all identified use cases and scenarios. & \centering\arraybackslash COG - 4 \\[1.1cm]
   \hline
-  \textbf{CLO 3} & Evaluate alternative system-level design concepts through trade studies against the stakeholder requirements, and justify the selection of the most suitable concept. & \centering\arraybackslash COG - 5 \\
+  \textbf{CLO 3} & Evaluate alternative system-level design concepts through trade studies against the stakeholder requirements, and justify the selection of the most suitable concept. & \centering\arraybackslash COG - 5 \\[1.1cm]
   \hline
-  \textbf{CLO 4} & Develop a system architecture by identifying subsystems and their interfaces, allocating functions to each subsystem, and deriving subsystem specifications through trade studies that balance cost, schedule and performance. & \centering\arraybackslash COG - 6 \\
+  \textbf{CLO 4} & Develop a system architecture by identifying subsystems and their interfaces, allocating functions to each subsystem, and deriving subsystem specifications through trade studies that balance cost, schedule and performance. & \centering\arraybackslash COG - 6 \\[1.1cm]
   \hline
-  \textbf{CLO 5} & Apply appropriate engineering tools to support preliminary design decisions in developing the capstone proposal. & \centering\arraybackslash COG - 3 \\
+  \textbf{CLO 5} & Apply appropriate engineering tools to support preliminary design decisions in developing the capstone proposal. & \centering\arraybackslash COG - 3 \\[1.1cm]
   \hline
   \textbf{CLO 6} & Demonstrate commitment to structured systems engineering practice by planning stage-gate work, managing risks, refining scope and design through formal reviews, and communicating technical work to stakeholders through reports and presentations. & \centering\arraybackslash AFF - 3 \\
-  \hline
+  \bottomrule
 \end{xltabular}}
 
 \section{Capstone Journey}
@@ -135,4 +135,293 @@ Your project is proposed by a faculty member, or you bring your own idea and a f
 Each team has four or five members, and more than half must be from Electrical and Computer Engineering (ECE). Students from other programs may join within the five-member limit. A different size is permitted only in exceptional cases, with written approval from the Capstone Committee before Gate 1.\\
 Build your team around complementary skills in hardware, software, analysis, technical writing and organisation. Discuss availability, interests and expectations before committing, and agree on how you will communicate, divide work and resolve disagreements.\\
 If you have not found a team, email the Capstone Committee by [deadline to be confirmed]. Do not wait for Gate 1.
+
+\newpage
+
+\section{Project Timeline}
+\noindent
+{\footnotesize
+ \renewcommand{\arraystretch}{1.25}
+ \setlength{\tabcolsep}{5pt}
+\begin{xltabular}{\textwidth}{@{}
+  p{0.8cm}                                          % Week
+  p{1.85cm}                                         % Dates
+  >{\hsize=0.85\hsize\raggedright\arraybackslash}X  % Course Theme
+  >{\hsize=1.35\hsize\raggedright\arraybackslash}X  % Deliverables and Milestones
+  >{\hsize=0.80\hsize\raggedright\arraybackslash}X  % Academic Calendar
+@{}}
+  \toprule
+  \textbf{Week} & \textbf{Dates} & \textbf{Course Theme} & \textbf{Deliverables and Milestones} & \textbf{Academic Calendar} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{Week} & \textbf{Dates} & \textbf{Course Theme} & \textbf{Deliverables and Milestones} & \textbf{Academic Calendar} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endlastfoot
+
+  1  & 6--8 Jan & Course kickoff & Pathway selection & Classes begin 6 Jan; working Saturday, 9 Jan \\
+  \midrule
+  2  & 11--15 Jan & Team formation & Gate 1: Project Selection & \\
+  \midrule
+  3  & 18--22 Jan & User needs and system boundary & Stakeholder List and User Needs Document with SDG Mapping, Context Diagram and Scenario List & Last day to drop, 20 Jan\\
+  \midrule
+  4  & 25--29 Jan & Requirements development & Stakeholder Requirements Document; Process Grade & \\
+  \midrule
+  5  & 1--5 Feb & Functional analysis and verification & High-Level Action Diagrams; Stakeholder Verification Requirements; Mock 1 & No classes 5 Feb \\
+  \midrule
+  6  & 8--12 Feb & Requirements review & Gate 2: Requirements; Process Grade; In-house Project Lock & Ramadan schedule from about 9 Feb; working Saturday, 13 Feb \\
+  \midrule
+  7  & 15--19 Feb & System interfaces and allocation   & System I/O Diagram and Function Allocation & \\
+  \midrule
+  8  & 22--26 Feb & Concept development and evaluation & System Concept Trade Studies and Risks; Process Grade & Mid-terms \\
+  \midrule
+  9  & 1--5 Mar & Adversarial design review & System Requirements Document; System Verification Requirements; Red Team Critique; Attack--Response Table; Mock 2 & No classes 1 Mar; mid-terms 2--5 Mar \\
+  \midrule
+  10 & 8--12 Mar & System concept review & Gate 3: System Concept; Process Grade & Eid holidays about 10--12 Mar; working Saturday, 13 Mar \\
+  \midrule
+  11 & 15--19 Mar & Initial system architecture & Detailed Action Diagrams; Physical I/O Diagram; Functional Requirements Document & \\
+  \midrule
+  12 & 22--26 Mar & Subsystem and component design & Subsystem Trade Studies and Risks; Subsystem Requirements; Subsystem Verification Requirements; Component Trade Study and Risks; Design Analysis Report and/or Initial Bill of Materials; Process Grade & No classes 23 Mar \\
+  \midrule
+  13 & 29 Mar--2 Apr & Capstone proposal and planning & Capstone Proposal with Project Plan; Mock 3 & Last day to withdraw, 2 Apr \\
+  \midrule
+  14 & 5--9 Apr & Architecture review  & Gate 4: Initial Architecture; Process Grade & Working Saturday, 10 Apr \\
+  \midrule
+  15 & 12--16 Apr & Design refinement & Closure of Gate 4 Conditions & \\
+  \midrule
+  16 & 19--23 Apr & Proposal finalisation & Final Capstone Proposal & \\
+  \midrule
+  17 & 26--27 Apr & Course conclusion & No final exam & Classes end 27 Apr \\
+\end{xltabular}}
+
+\section{Deliverables and Assessment}
+
+\subsection{Stage 1: Requirements (15\%)}
+\noindent\begin{tabularx}{\linewidth}{Xcr}
+\toprule
+\textbf{Deliverable} & \textbf{Week} & \textbf{Weight}\\
+\midrule
+Stakeholder List and User Needs Document with SDG Mapping & 3 & 4\%\\
+Context Diagram and Scenario List & 3 & 3\%\\
+Stakeholder Requirements Document & 4 & 3\%\\
+High-Level Action Diagrams & 5 & 2\%\\
+Stakeholder Verification Requirements & 5 & 3\%\\
+\bottomrule
+\end{tabularx}
+
+\smallskip
+\noindent\textit{Details and rubrics: \hyperref[app:c1]{Appendix C.1}}
+
+\subsection{Stage 2: System Concept (18\%)}
+\noindent\begin{tabularx}{\linewidth}{Xcr}
+\toprule
+\textbf{Deliverable} & \textbf{Week} & \textbf{Weight}\\
+\midrule
+System I/O Diagram and Function Allocation & 7 & 4\%\\
+System Concept Trade Studies and Risks & 8 & 5\%\\
+System Requirements Document & 9 & 1.5\%\\
+System Verification Requirements & 9 & 1.5\%\\
+Red Team Critique & 9 & 6\%\\
+\bottomrule
+\end{tabularx}
+
+\smallskip
+\noindent\textit{Details and rubrics, including the Attack--Response Table:
+\hyperref[app:c2]{Appendix C.2}}
+
+\subsection{Stage 3: Initial Architecture (15\%)}
+\noindent\begin{tabularx}{\linewidth}{Xcr}
+\toprule
+\textbf{Deliverable} & \textbf{Week} & \textbf{Weight}\\
+\midrule
+Detailed Action Diagrams & 11 & \multirow{9}{*}{\shortstack[r]{15\%\\combined}}\\
+Physical I/O Diagram & 11 & \\
+Functional Requirements Document & 11 & \\
+Subsystem Trade Studies and Risks & 12 & \\
+Subsystem Requirements & 12 & \\
+Subsystem Verification Requirements & 12 & \\
+Component Trade Study and Risks & 12 & \\
+Design Analysis Report and/or Initial Bill of Materials & 12 & \\
+Capstone Proposal with Project Plan & 13 & \\
+\bottomrule
+\end{tabularx}
+
+\smallskip
+\noindent The Stage 3 grade is individual and based on the
+deliverables you own.
+
+\noindent\textit{Details and rubrics: \hyperref[app:c3]{Appendix C.3}}
+
+\subsection{Gate Presentations (37\%)}
+Each stage closes with a mock presentation, followed one week later by
+the final gate presentation.
+
+\medskip
+\noindent\begin{tabularx}{\linewidth}{Xcr}
+\toprule
+\textbf{Presentation} & \textbf{Week} & \textbf{Weight}\\
+\midrule
+Gate 2 Mock: Requirements & 5 & 4\%\\
+Gate 2 Final: Requirements & 6 & 7\%\\
+\midrule
+Gate 3 Mock: System Concept & 9 & 4\%\\
+Gate 3 Final: System Concept & 10 & 7\%\\
+\midrule
+Gate 4 Mock: Initial Architecture & 13 & 6\%\\
+Gate 4 Final: Initial Architecture & 14 & 9\%\\
+\bottomrule
+\end{tabularx}
+
+\smallskip
+\noindent\textit{Details and rubrics: \hyperref[app:c4]{Appendix C.4}}
+
+\subsection{Project Management and Systems Engineering Process (15\%)}
+Your process is assessed in Weeks 4, 6, 8, 10, 12 and 14, with each
+assessment worth 2.5\%.
+
+\noindent\textit{Details and rubric: \hyperref[app:c5]{Appendix C.5}}
+
+\subsection{Grade Summary}
+\noindent\begin{tabularx}{\linewidth}{Xr}
+\toprule
+\textbf{Component} & \textbf{Weight}\\
+\midrule
+Stage 1: Requirements & 15\%\\
+Stage 2: System Concept & 18\%\\
+Stage 3: Initial Architecture & 15\%\\
+Gate Presentations (Mock and Final) & 37\%\\
+Project Management and Systems Engineering Process & 15\%\\
+\midrule
+\textbf{Total} & \textbf{100\%}\\
+\bottomrule
+\end{tabularx}
+
+\newpage
+
+\section{Course Policies}
+These policies apply to all students on both pathways. Where this handbook
+and the syllabus disagree, follow the syllabus and inform the Capstone
+Committee.
+
+\subsection{Attendance}
+Studio sessions, coach check-ins and scheduled reviews are mandatory.
+
+\subsubsection{Minimum Requirement}
+You must attend at least 85\% of scheduled sessions. The instructor may set
+a stricter threshold. If you do not meet the requirement, you cannot receive
+credit and the OASR will remove you from the course.
+
+\subsubsection{Correcting Attendance Records}
+If your record on PSCS is wrong, inform the instructor by the same day's
+session in the following week, within eight days of the record.
+
+\subsubsection{Medical and Family Emergencies}
+Inform the OASR within ten days of an absence caused by a medical issue or
+family emergency.
+
+\subsubsection{Missing a Review}
+If you know you will miss a review, tell your coach and the Capstone
+Committee as early as possible. Telling them does not by itself excuse the
+absence.
+
+\subsection{Meeting the Course Instructor}
+Every student must meet the course instructor individually during office
+hours at least once. Hold this meeting within the first five weeks; it must
+take place before mid-terms. Missing it may lead to a grade reduction or
+other penalty, and an academic hold from the Registrar's Office.
+
+\subsection{Submissions and Late Work}
+Late submissions are not accepted. Plan your work so that problems with
+files, tools or teammates can be resolved before the deadline.
+
+\subsubsection{Revised Submission for In-house Teams}
+Because in-house teams may finalise their projects as late as Week 6, they
+may submit one revised version of their Stage 1 deliverables by the end of
+Week 8. The revised version is graded in place of the original.
+
+\subsubsection{Deliverable Exemptions}
+If a deliverable does not suit your project, request an exemption before its
+due date. Both your faculty advisor and the course instructor must agree.
+
+\subsection{Academic Integrity}
+The Habib University Student Honor Code applies to everything you submit.
+
+\begin{itemize}
+  \item \textbf{Plagiarism:} presenting the work of others as your own.
+  Cite all sources, including text, code, figures, data and designs.
+  \item \textbf{Cheating:} obtaining or using unauthorised information for
+  personal or academic benefit.
+  \item \textbf{Collusion:} giving unauthorised help, or failing to take
+  reasonable care to prevent it.
+\end{itemize}
+
+You may discuss ideas with students outside your team, but do not share or
+hold copies of each other's work. Do not submit the same work or project for
+credit in another course without permission from all instructors concerned.
+Violations are reported to the Student Conduct Office and may result in
+failing the course and further disciplinary action.
+
+\subsection{Use of Generative AI}
+You may use generative AI on an assessment only with the course instructor's
+prior permission. When permitted, declare its use and cite the generated
+content. Undeclared use is treated as plagiarism. Do not upload confidential
+sponsor information to AI tools without the sponsor's consent.
+
+\subsection{Team Responsibilities and Disputes}
+Every member must contribute fairly and be able to explain the whole
+project.
+
+\begin{enumerate}
+  \item Raise the problem within your team.
+  \item If it is not settled within a week, take it to your coach.
+  \item If it remains unresolved, approach your advisor, then the course
+  instructor and the Capstone Committee.
+\end{enumerate}
+
+Tell your advisor about any serious disagreement and how it was resolved.
+If a member stops contributing, inform your coach early and provide
+evidence, such as Jira records.
+
+\subsection{Changing Team, Project or Pathway}
+Takhleeq teams lock at the end of Week 2 and in-house teams at the end of
+Week 6.
+
+\begin{itemize}
+  \item \textbf{Before the lock date:} you may make changes after informing
+  your coach and the Capstone Committee.
+  \item \textbf{After the lock date:} submit a written request to the
+  Capstone Committee, agreed by both advisors involved.
+  \item \textbf{Leaving a Takhleeq project:} the Takhleeq Office must also
+  agree.
+  \item \textbf{Fewer than four members:} the Committee decides whether the
+  team continues, gains a member or merges.
+\end{itemize}
+
+\subsection{Confidentiality and Intellectual Property}
+Treat sponsor information as confidential unless the sponsor says otherwise
+in writing. Without consent, do not publish it, upload it to outside tools
+or show it to other teams, including during the Red Team exchange. Agree
+with your Assistant Manager what the other team may see. Send any
+confidentiality or intellectual property agreement to the Takhleeq Office
+before signing it.
+
+\subsection{Interviews, Photographs and Recordings}
+\begin{itemize}
+  \item Explain who you are, what the project is and how you will use the
+  responses.
+  \item Get permission before recording or photographing anyone.
+  \item Identify people by role, not name, in your documents.
+  \item Store recordings where only your team and coach can access them.
+\end{itemize}
+
+\subsection{Funding, Expenses and Outside Help}
+Sponsors decide on funding after Gate 4, based on your budget and bill of
+materials. The PD Office arranges in-house hardware budgets over the summer.
+Do not expect repayment for your own spending without prior written
+approval. Get your advisor's written approval before asking or paying anyone
+outside the university to do part of the project.
+
+\end{document}
 \end{document}
